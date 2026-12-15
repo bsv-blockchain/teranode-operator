@@ -4,7 +4,7 @@
 # and satisfies supply-chain scanners (Scorecard Pinned-Dependencies) while still resolving
 # to the correct per-platform image for multi-arch builds (linux/amd64, linux/arm64, ...).
 # To refresh: docker buildx imagetools inspect golang:<version> and copy the top-level Digest.
-FROM golang:1.27.4@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5 AS builder
+FROM golang:1.27.5@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb AS builder
 ARG TARGETOS
 ARG TARGETARCH
 
